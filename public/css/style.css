@@ -1,0 +1,54 @@
+/* Couleurs de l'application */
+:root {
+    --principal: #1f4e79;
+    --accent: #2e86c1;
+    --fond: #f4f6f8;
+    --texte: #222;
+    --bord: #dde3e8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, "Segoe UI", sans-serif; background: var(--fond); color: var(--texte); line-height: 1.5; }
+
+/* Barre de navigation */
+.barre { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 14px 6%; background: var(--principal); }
+.barre a { color: #fff; text-decoration: none; }
+.logo { font-weight: 700; font-size: 1.2rem; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; }
+nav a { padding: 6px 12px; border-radius: 6px; }
+nav a:hover, nav a.actif { background: rgba(255, 255, 255, .18); }
+
+main { max-width: 960px; margin: 28px auto; padding: 0 16px; }
+h1 { margin-bottom: 18px; color: var(--principal); }
+h2 { font-size: 1.05rem; margin-bottom: 10px; }
+footer { text-align: center; padding: 20px; color: #6b7580; font-size: .85rem; }
+
+/* Cartes et tableau de bord */
+.carte { background: #fff; border: 1px solid var(--bord); border-radius: 10px; padding: 18px; margin-bottom: 20px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.stats a { text-align: center; text-decoration: none; color: var(--texte); }
+.stats a:hover { border-color: var(--accent); }
+.stats strong { display: block; font-size: 2.4rem; color: var(--accent); }
+
+/* Formulaires */
+.ligne { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.ligne input, .ligne select { flex: 1 1 180px; padding: 9px 10px; border: 1px solid var(--bord); border-radius: 6px; font: inherit; }
+.recherche { margin-bottom: 14px; }
+button { padding: 8px 16px; border: 0; border-radius: 6px; background: var(--accent); color: #fff; font: inherit; cursor: pointer; }
+button:hover { background: var(--principal); }
+button.danger { background: #c0392b; }
+
+/* Tableaux (défilement horizontal sur petit écran) */
+.tableau { overflow-x: auto; background: #fff; border: 1px solid var(--bord); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--bord); }
+th { background: #eaf1f7; }
+.actions { display: flex; gap: 10px; align-items: center; }
+
+/* Messages et étiquettes */
+.message { padding: 12px 16px; border-radius: 8px; margin-bottom: 18px; }
+.succes { background: #e3f5e8; color: #1e6b34; }
+.erreur { background: #fdecea; color: #a12a1f; }
+.badge { padding: 3px 10px; border-radius: 20px; font-size: .82rem; white-space: nowrap; }
+.libre { background: #e3f5e8; color: #1e6b34; }
+.pris { background: #fff0d9; color: #8a5a00; }
