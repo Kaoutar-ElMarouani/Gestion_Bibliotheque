@@ -2,9 +2,17 @@
 
 Application web de gestion de bibliothèque, développée en **PHP orienté objet** avec une architecture **MVC**.
 
-## Aperçu
-![Accueil](captures/accueil.png)
+## Aperçu de l'application
+### Tableau de bord
+![Tableau de bord](captures/accueil.png)
+
+### Livres
 ![Livres](captures/livres.png)
+
+### Adhérents
+![Adhérents](captures/adherents.png)
+
+### Emprunts
 ![Emprunts](captures/emprunts.png)
 
 ## Fonctionnalités
@@ -26,15 +34,16 @@ app/
 config/         paramètres de connexion
 database/       script SQL
 docs/           diagrammes UML, MCD et MLD
+captures/       captures d'écran
 public/         point d'entrée (index.php) et CSS
 ```
 
 ## Installation avec WampServer
 Prérequis : WampServer (PHP 8.1 ou plus) et Composer.
-1. Placer le projet dans `C:\wamp64\www\bibliotheque`
+1. Placer le projet dans `C:\wamp64\www\Gestion_Bibliotheque`
 2. Importer `database/schema.sql` dans phpMyAdmin
 3. Dans le dossier du projet, lancer `composer install`
-4. Ouvrir http://localhost/bibliotheque/public/
+4. Ouvrir http://localhost/Gestion_Bibliotheque/public/
 
 Si la connexion échoue, vérifier le port et le mot de passe dans `config/config.php`
 (WampServer peut utiliser le port 3306 pour MariaDB et un autre pour MySQL).
@@ -45,8 +54,15 @@ Si la connexion échoue, vérifier le port et le mot de passe dans `config/confi
 - Jeton CSRF sur les formulaires
 - Validation côté serveur
 
-## Conception
-Voir [docs/UML.md](docs/UML.md).
+## Diagrammes UML
+### Cas d'utilisation
+![Cas d'utilisation](docs/cas_utilisation.png)
+
+### Classes
+![Classes](docs/classes.png)
+
+### Séquence : emprunter un livre
+![Séquence](docs/sequence_emprunt.png)
 
 ## Limites et améliorations possibles
 - Pas d'authentification : l'application est prévue pour un usage local

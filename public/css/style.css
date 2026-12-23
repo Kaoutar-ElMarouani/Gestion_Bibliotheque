@@ -43,7 +43,8 @@ button.danger { background: #c0392b; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--bord); }
 th { background: #eaf1f7; }
-.actions { display: flex; gap: 10px; align-items: center; }
+.actions { white-space: nowrap; }
+.actions > * { display: inline-block; vertical-align: middle; margin-right: 10px; }
 
 /* Messages et étiquettes */
 .message { padding: 12px 16px; border-radius: 8px; margin-bottom: 18px; }
